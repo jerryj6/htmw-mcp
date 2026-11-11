@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "htmw": {
+      "command": "node",
+      "args": ["/absolute/path/to/htmw-mcp/dist/index.js"],
+      "env": {
+        "HTMW_USERNAME": "your_username",
+        "HTMW_PASSWORD": "your_password"
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+services:
+  htmw:
+    build: .
+    init: true
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      HTMW_USERNAME: ${HTMW_USERNAME:?Set HTMW_USERNAME in .env}
+      HTMW_PASSWORD: ${HTMW_PASSWORD:?Set HTMW_PASSWORD in .env}
+      MCP_AUTH_TOKEN: ${MCP_AUTH_TOKEN:?Set MCP_AUTH_TOKEN in .env}
+      HTMW_TOURNAMENT_ID: ${HTMW_TOURNAMENT_ID:-}
+      MCP_ALLOWED_ORIGINS: ${MCP_ALLOWED_ORIGINS:-}

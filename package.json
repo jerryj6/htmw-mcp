@@ -1,0 +1,46 @@
+{
+  "name": "htmw-mcp",
+  "version": "2.0.0",
+  "private": true,
+  "description": "A focused MCP server for the HowTheMarketWorks stock market simulator.",
+  "type": "module",
+  "main": "dist/index.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jerryj6/htmw-mcp.git"
+  },
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "stdio": "node dist/index.js",
+    "serve": "node dist/server.js",
+    "dev": "tsc --watch",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "npm run format:check && npm test",
+    "smoke:http": "node scripts/smoke-http.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.1",
+    "cheerio": "1.2.0",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "tough-cookie": "6.0.2",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.0.0",
+    "prettier": "3.9.9",
+    "typescript": "^5.0.0"
+  },
+  "homepage": "https://github.com/jerryj6/htmw-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/jerryj6/htmw-mcp/issues"
+  }
+}
