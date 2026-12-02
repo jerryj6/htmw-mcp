@@ -1,10 +1,11 @@
 # HTMW MCP
 
-Connect your [HowTheMarketWorks](https://www.howthemarketworks.com) simulator account to an AI assistant through the Model Context Protocol.
+[![Release](https://img.shields.io/github/v/release/jerryj6/htmw-mcp?style=flat-square&label=Release)](https://github.com/jerryj6/htmw-mcp/releases)
+[![CI](https://img.shields.io/github/actions/workflow/status/jerryj6/htmw-mcp/ci.yml?style=flat-square&label=CI)](https://github.com/jerryj6/htmw-mcp/actions/workflows/ci.yml)
+[![Node.js 22+](https://img.shields.io/badge/Node.js-22%2B-417E38?style=flat-square)](https://nodejs.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-0F7A51?style=flat-square)](LICENSE)
 
-[![CI](https://github.com/jerryj6/htmw-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/jerryj6/htmw-mcp/actions/workflows/ci.yml)
-![Node.js 22+](https://img.shields.io/badge/Node.js-22%2B-417E38)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+Connect your [HowTheMarketWorks](https://www.howthemarketworks.com) simulator account to an AI assistant through the Model Context Protocol.
 
 Read your portfolio, look up quotes, search symbols, inspect orders and transaction history, and check contest rankings. You can also place or cancel a simulated order after explicitly requesting it. The server provides nine tools over stdio or authenticated HTTP.
 
